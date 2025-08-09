@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>عن | منوی کافه</title>
+<style>
+  @import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css');
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Vazir', Tahoma, sans-serif;
+    background: #1e1e1e;
+    color: #eee;
+    overflow-x: hidden;
+    direction: rtl;
+  }
+
+  header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: #111;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #ff9f1c;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.7);
+  }
+
+  main {
+    padding: 7rem 2rem 4rem 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  section {
+    margin-bottom: 4rem;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  section.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  h2 {
+    font-size: 2rem;
+    color: #ff9f1c;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #ff9f1c;
+    padding-bottom: 0.3rem;
+    letter-spacing: 2px;
+  }
+
+  ul.menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  ul.menu-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 15px;
+    border-bottom: 1px solid #333;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: background 0.3s ease;
+    cursor: default;
+  }
+
+  ul.menu-list li:hover {
+    background: #ff9f1c22;
+  }
+
+  ul.menu-list li span.item-name {
+    flex: 1;
+  }
+
+  ul.menu-list li span.price {
+    font-weight: 700;
+    color: #ff9f1c;
+    min-width: 60px;
+    text-align: left;
+    font-feature-settings: "tnum";
+    direction: ltr;
+    font-family: 'Courier New', Courier, monospace;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #111;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #ff9f1c;
+    border-radius: 6px;
+  }
+
+  footer {
+    font-size: 0.7rem;
+    color: #aaa;
+    text-align: center;
+    padding: 1rem 0;
+    letter-spacing: 1px;
+    font-weight: 300;
+    user-select: none;
+  }
+
+  @media(max-width: 600px) {
+    header {
+      font-size: 1.8rem;
+      padding: 1rem 1rem;
+    }
+    main {
+      padding: 6rem 1rem 3rem 1rem;
+    }
+    ul.menu-list li {
+      font-size: 1rem;
+      padding: 10px 8px;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<header>عن</header>
+
+<main>
+  <section id="hot-drinks" class="menu-section">
+    <h2>نوشیدنی‌های گرم</h2>
+    <ul class="menu-list">
+      <li><span class="item-name">اسپرسو</span> <span class="price">25</span></li>
+      <li><span class="item-name">آمریکانو</span> <span class="price">30</span></li>
+      <li><span class="item-name">کاپوچینو</span> <span class="price">35</span></li>
+      <li><span class="item-name">لاته</span> <span class="price">40</span></li>
+      <li><span class="item-name">موکا</span> <span class="price">45</span></li>
+      <li><span class="item-name">ماکیاتو</span> <span class="price">37</span></li>
+      <li><span class="item-name">فلت وایت</span> <span class="price">42</span></li>
+      <li><span class="item-name">قهوه ترک</span> <span class="price">32</span></li>
+      <li><span class="item-name">چای لاته</span> <span class="price">38</span></li>
+      <li><span class="item-name">هات چاکلت</span> <span class="price">41</span></li>
+    </ul>
+  </section>
+
+  <section id="cold-drinks" class="menu-section">
+    <h2>نوشیدنی‌های سرد</h2>
+    <ul class="menu-list">
+      <li><span class="item-name">آیس کافی</span> <span class="price">30</span></li>
+      <li><span class="item-name">آیس لاته</span> <span class="price">37</span></li>
+      <li><span class="item-name">کولد برو</span> <span class="price">45</span></li>
+      <li><span class="item-name">آیس موکا</span> <span class="price">46</span></li>
+      <li><span class="item-name">فرپوکچینو</span> <span class="price">50</span></li>
+      <li><span class="item-name">لیموناد</span> <span class="price">28</span></li>
+      <li><span class="item-name">آیس تی</span> <span class="price">27</span></li>
+      <li><span class="item-name">چاکلت سرد</span> <span class="price">41</span></li>
+      <li><span class="item-name">منت موجیتو</span> <span class="price">42</span></li>
+      <li><span class="item-name">آب گازدار</span> <span class="price">25</span></li>
+    </ul>
+  </section>
+
+  <section id="bakery" class="menu-section">
+    <h2>شیرینی‌جات</h2>
+    <ul class="menu-list">
+      <li><span class="item-name">کرواسان</span> <span class="price">22</span></li>
+      <li><span class="item-name">مافین</span> <span class="price">20</span></li>
+      <li><span class="item-name">بگیل</span> <span class="price">23</span></li>
+      <li><span class="item-name">اسکون بلوبری</span> <span class="price">28</span></li>
+      <li><span class="item-name">کوکی شکلاتی</span> <span class="price">19</span></li>
+      <li><span class="item-name">نان موزی</span> <span class="price">25</span></li>
+      <li><span class="item-name">رول دارچینی</span> <span class="price">30</span></li>
+      <li><span class="item-name">قطعه چیزکیک</span> <span class="price">40</span></li>
+      <li><span class="item-name">کیک هویج</span> <span class="price">35</span></li>
+      <li><span class="item-name">براونی شکلاتی</span> <span class="price">37</span></li>
+    </ul>
+  </section>
+
+  <section id="specials" class="menu-section">
+    <h2>ویژه‌ها</h2>
+    <ul class="menu-list">
+      <li><span class="item-name">لاته کدو حلوایی</span> <span class="price">50</span></li>
+      <li><span class="item-name">موکای کارامل نمکی</span> <span class="price">52</span></li>
+      <li><span class="item-name">لاته چای سبز ماتچا</span> <span class="price">55</span></li>
+      <li><span class="item-name">شیر زردچوبه</span> <span class="price">48</span></li>
+      <li><span class="item-name">لاته وانیل گل رز</span> <span class="price">51</span></li>
+      <li><span class="item-name">لاته اسطوخودوس عسل</span> <span class="price">52</span></li>
+      <li><span class="item-name">کاپوچینو هل‌دار</span> <span class="price">50</span></li>
+      <li><span class="item-name">آیس لاته نارگیلی</span> <span class="price">49</span></li>
+      <li><span class="item-name">اسپرسو تونیک</span> <span class="price">47</span></li>
+      <li><span class="item-name">آفوگاتو</span> <span class="price">55</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  designed by Arshia Esmaeili
+</footer>
+
+<script>
+  const sections = document.querySelectorAll('.menu-section');
+
+  const revealOnScroll = () => {
+    const windowBottom = window.innerHeight;
+    sections.forEach(section => {
+      const sectionTop = section.getBoundingClientRect().top;
+      if (sectionTop < windowBottom - 100) {
+        section.classList.add('visible');
+      }
+    });
+  };
+
+  window.addEventListener('scroll', revealOnScroll);
+  window.addEventListener('load', revealOnScroll);
+</script>
+
+</body>
+</html>
